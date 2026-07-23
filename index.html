@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>zhuAI | Local AI optimized for AMD hardware</title>
+    <meta
+      name="description"
+      content="zhuAI is a local AI tool optimized for AMD hardware, enabling low-cost deployment and private AI workflows."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark"></span>
+        <span>zhuAI</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#use-cases" data-i18n="nav.useCases">Use Cases</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language switch">
+          <button class="lang-btn active" type="button" data-lang="zh" aria-pressed="true">中文</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-primary" href="#contact" data-i18n="header.cta">Download Trial</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">本地 AI · 面向 AMD 硬件优化</p>
+          <h1 data-i18n="hero.title">在 AMD 设备上运行主流大模型</h1>
+          <p class="hero-copy" data-i18n="hero.copy">
+            zhuAI 是一款面向 AMD 硬件优化的本地 AI 工具，帮助中小企业和个人用户以低成本方式部署自己的 AI 工作流。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" data-i18n="hero.primaryCta">下载试用</a>
+            <a class="btn btn-secondary" href="#features" data-i18n="hero.secondaryCta">了解更多</a>
+          </div>
+          <p class="hero-meta" data-i18n="hero.meta">Run mainstream LLMs on AMD hardware · Low-cost deployment · Private local AI</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="assets/hero-placeholder.svg" alt="zhuAI product preview placeholder" />
+        </div>
+      </section>
+
+      <section class="section feature-section" id="features">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="features.eyebrow">Why choose zhuAI</p>
+          <h2 data-i18n="features.title">为什么选择 zhuAI</h2>
+          <p class="section-lead" data-i18n="features.lead">
+            低成本使用 · 面向 AMD Halo AI PC · 本地部署，隐私可控
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="feature-card">
+            <div class="icon">01</div>
+            <h3 data-i18n="features.card1Title">低成本使用</h3>
+            <p data-i18n="features.card1Body">在消费级硬件上运行主流模型，降低部署与使用成本。</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">02</div>
+            <h3 data-i18n="features.card2Title">面向 AMD Halo AI PC 优化</h3>
+            <p data-i18n="features.card2Body">针对 AMD 硬件生态进行专门优化，提升兼容性与运行体验。</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">03</div>
+            <h3 data-i18n="features.card3Title">本地部署，隐私可控</h3>
+            <p data-i18n="features.card3Body">数据留在本地，减少云端依赖，提升安全性与可控性。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section capability-section">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="capabilities.eyebrow">Built for local AI workflows</p>
+          <h2 data-i18n="capabilities.title">为本地 AI 工作流而设计</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-item">
+            <h3 data-i18n="capabilities.item1Title">支持主流大模型</h3>
+            <p data-i18n="capabilities.item1Body">兼容 GLM 5.2 等主流模型，适合本地推理与实验场景。</p>
+          </article>
+          <article class="capability-item">
+            <h3 data-i18n="capabilities.item2Title">本地推理</h3>
+            <p data-i18n="capabilities.item2Body">将推理流程放在本地执行，适合更注重成本与隐私的使用场景。</p>
+          </article>
+          <article class="capability-item">
+            <h3 data-i18n="capabilities.item3Title">构建自己的 token factory</h3>
+            <p data-i18n="capabilities.item3Body">为内容生成、知识处理和智能工作流提供可控的底层能力。</p>
+          </article>
+          <article class="capability-item">
+            <h3 data-i18n="capabilities.item4Title">适合个人与中小团队</h3>
+            <p data-i18n="capabilities.item4Body">无需复杂云端基础设施，也能快速开始。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section use-case-section" id="use-cases">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="useCases.eyebrow">Use cases</p>
+          <h2 data-i18n="useCases.title">适用场景</h2>
+        </div>
+
+        <div class="use-case-grid">
+          <article class="use-case-card">
+            <h3 data-i18n="useCases.card1Title">企业内部知识助手</h3>
+            <p data-i18n="useCases.card1Body">为企业内部流程提供可控且可部署的 AI 助手能力。</p>
+          </article>
+          <article class="use-case-card">
+            <h3 data-i18n="useCases.card2Title">个人与团队 AI 工作流</h3>
+            <p data-i18n="useCases.card2Body">帮助个人用户和小团队在本地搭建自己的 AI 工具链。</p>
+          </article>
+          <article class="use-case-card">
+            <h3 data-i18n="useCases.card3Title">内容生成与智能应用</h3>
+            <p data-i18n="useCases.card3Body">适合本地化内容生成、问答和轻量智能应用场景。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section hardware-section">
+        <div class="hardware-copy">
+          <p class="eyebrow" data-i18n="hardware.eyebrow">Optimized for AMD hardware</p>
+          <h2 data-i18n="hardware.title">面向 AMD 硬件的优化方案</h2>
+          <p data-i18n="hardware.body">
+            zhuAI 针对 AMD 硬件环境进行专门优化，帮助用户在消费级设备上更高效地运行主流模型。它适合 AMD Halo AI PC 等场景，兼顾性能、成本与易用性。
+          </p>
+        </div>
+        <div class="hardware-visual">
+          <img src="assets/hero-placeholder.svg" alt="AMD hardware illustration placeholder" />
+        </div>
+      </section>
+
+      <section class="section cta-section" id="contact">
+        <h2 data-i18n="cta.title">准备好体验本地 AI 了吗？</h2>
+        <p data-i18n="cta.body">立即下载试用，探索面向 AMD 硬件的本地 AI 新方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#" data-i18n="cta.primaryCta">下载试用</a>
+          <a class="btn btn-secondary" href="mailto:contact@example.com" data-i18n="cta.secondaryCta">联系我们</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top">
+        <span class="brand-mark"></span>
+        <span>zhuAI</span>
+      </a>
+      <p data-i18n="footer.tagline">Local AI tool · optimized for AMD hardware</p>
+      <p data-i18n="footer.contact">Contact: contact@example.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

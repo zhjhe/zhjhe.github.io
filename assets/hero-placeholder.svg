@@ -1,0 +1,32 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="40" fill="#0B1024"/>
+  <rect x="56" y="56" width="848" height="608" rx="28" fill="url(#bg)" stroke="#263154" stroke-width="2"/>
+  <circle cx="268" cy="256" r="164" fill="url(#orb1)" fill-opacity="0.5"/>
+  <circle cx="690" cy="424" r="132" fill="url(#orb2)" fill-opacity="0.45"/>
+  <rect x="144" y="182" width="336" height="216" rx="24" fill="#0F1836" stroke="#4BE4FB" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="180" y="220" width="174" height="14" rx="7" fill="#4BE4FB" fill-opacity="0.85"/>
+  <rect x="180" y="252" width="228" height="12" rx="6" fill="#84A9FF" fill-opacity="0.75"/>
+  <rect x="180" y="282" width="152" height="12" rx="6" fill="#84A9FF" fill-opacity="0.65"/>
+  <rect x="520" y="182" width="278" height="228" rx="24" fill="#0F1836" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="552" y="220" width="212" height="14" rx="7" fill="#8B5CF6" fill-opacity="0.8"/>
+  <rect x="552" y="252" width="164" height="12" rx="6" fill="#B08CFF" fill-opacity="0.7"/>
+  <rect x="552" y="282" width="124" height="12" rx="6" fill="#B08CFF" fill-opacity="0.6"/>
+  <rect x="222" y="434" width="516" height="92" rx="20" fill="#0F1836" stroke="#8BA1D8" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M268 480H700" stroke="#4BE4FB" stroke-width="12" stroke-linecap="round"/>
+  <path d="M268 506H638" stroke="#84A9FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M268 532H576" stroke="#B08CFF" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="94" y1="110" x2="848" y2="628" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131C42"/>
+      <stop offset="1" stop-color="#070B1D"/>
+    </linearGradient>
+    <linearGradient id="orb1" x1="150" y1="132" x2="410" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4BE4FB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="orb2" x1="618" y1="332" x2="790" y2="536" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4BE4FB"/>
+    </linearGradient>
+  </defs>
+</svg>
