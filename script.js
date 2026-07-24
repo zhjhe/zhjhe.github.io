@@ -1,35 +1,89 @@
-const langButtons = document.querySelectorAll('.lang-btn');
+const langButtons = document.querySelectorAll('.lang-option');
+const langTrigger = document.querySelector('.lang-trigger');
+const languagePicker = document.querySelector('.language-picker');
 const elementsToTranslate = document.querySelectorAll('[data-i18n]');
 
-let translations = {};
+let translations = { zh: {}, en: {} };
+
+function detectLocaleFromHeading(label) {
+  const normalized = label.toLowerCase();
+
+  if (normalized.includes('中文') || normalized.includes('zh') || normalized.includes('chinese') || normalized.includes('cn')) {
+    return 'zh';
+  }
+
+  if (normalized.includes('english') || normalized.includes('en')) {
+    return 'en';
+  }
+
+  return null;
+}
 
 function parseMarkdownContent(markdown) {
-  const sections = {};
-  let currentSection = null;
+  const parsed = { zh: {}, en: {} };
+  let currentLocale = null;
 
-  markdown.split(/\n/).forEach((line) => {
-    if (line.startsWith('## ')) {
-      currentSection = line.slice(3).trim();
-      sections[currentSection] = {};
+  markdown.split(/\n/).forEach((rawLine) => {
+    const line = rawLine.trim();
+
+    if (!line) {
       return;
     }
 
-    if (!currentSection || !line.includes(':')) {
+    const headingMatch = line.match(/^##\s+(.+)$/);
+    if (headingMatch) {
+      currentLocale = detectLocaleFromHeading(headingMatch[1]);
       return;
     }
 
-    const [key, ...valueParts] = line.split(':');
-    sections[currentSection][key.trim()] = valueParts.join(':').trim();
+    if (!currentLocale || line.startsWith('###')) {
+      return;
+    }
+
+    const separatorIndex = line.indexOf(':');
+    if (separatorIndex === -1) {
+      return;
+    }
+
+    const key = line.slice(0, separatorIndex).trim();
+    const value = line.slice(separatorIndex + 1).trim();
+
+    if (key && value) {
+      parsed[currentLocale][key] = value;
+    }
   });
 
-  return sections;
+  return parsed;
+}
+
+function getPreferredLanguage() {
+  try {
+    const stored = window.localStorage.getItem('zhuai-language');
+    if (stored === 'zh' || stored === 'en') {
+      return stored;
+    }
+  } catch (error) {
+    console.warn('Unable to read saved language preference', error);
+  }
+
+  const browserLanguage = navigator.language || navigator.userLanguage || '';
+  return browserLanguage.toLowerCase().startsWith('en') ? 'en' : 'zh';
 }
 
 async function loadContent() {
-  const response = await fetch('content.md');
-  const markdown = await response.text();
-  translations = parseMarkdownContent(markdown);
-  setLanguage('zh');
+  try {
+    const response = await fetch('content.md');
+    if (!response.ok) {
+      throw new Error('Failed to load content');
+    }
+
+    const markdown = await response.text();
+    translations = parseMarkdownContent(markdown);
+    setLanguage(getPreferredLanguage());
+  } catch (error) {
+    console.warn('Unable to load translated content', error);
+    setLanguage('zh');
+  }
 }
 
 function setLanguage(lang) {
@@ -49,11 +103,51 @@ function setLanguage(lang) {
     button.setAttribute('aria-pressed', String(isActive));
   });
 
+  const currentFlag = lang === 'en' ? '🇺🇸' : '🇨🇳';
+  if (langTrigger) {
+    langTrigger.querySelector('.flag').textContent = currentFlag;
+    langTrigger.setAttribute('aria-label', lang === 'en' ? 'Select language' : '选择语言');
+  }
+
   document.documentElement.lang = lang === 'en' ? 'en' : 'zh';
+  document.documentElement.dataset.locale = lang;
+
+  try {
+    window.localStorage.setItem('zhuai-language', lang);
+  } catch (error) {
+    console.warn('Unable to save language preference', error);
+  }
+}
+
+if (langTrigger) {
+  langTrigger.addEventListener('click', () => {
+    const isOpen = languagePicker.classList.toggle('open');
+    langTrigger.setAttribute('aria-expanded', String(isOpen));
+  });
 }
 
 langButtons.forEach((button) => {
-  button.addEventListener('click', () => setLanguage(button.getAttribute('data-lang')));
+  button.addEventListener('click', () => {
+    const nextLang = button.getAttribute('data-lang');
+    setLanguage(nextLang);
+    if (languagePicker) {
+      languagePicker.classList.remove('open');
+      langTrigger.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+
+document.addEventListener('click', (event) => {
+  if (!languagePicker) {
+    return;
+  }
+
+  if (!languagePicker.contains(event.target)) {
+    languagePicker.classList.remove('open');
+    if (langTrigger) {
+      langTrigger.setAttribute('aria-expanded', 'false');
+    }
+  }
 });
 
 loadContent();

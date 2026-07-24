@@ -13,8 +13,8 @@ header.cta: 下载试用
 
 ### Hero 区
 hero.eyebrow: 本地 AI · 面向 AMD 硬件优化
-hero.title: 在 AMD 设备上运行主流大模型
-hero.copy: zhuAI 是一款面向 AMD 硬件优化的本地 AI 工具，帮助中小企业和个人用户以低成本方式部署自己的 AI 工作流。
+hero.title: 在消费级硬件上运行主流大模型
+hero.copy: zhuAI 是性能最强的 AI 解决方案，为中小企业和个人用户部署私有 Token Factory，构建自己的 AI 工作流。。
 hero.primaryCta: 下载试用
 hero.secondaryCta: 了解更多
 hero.meta: Run mainstream LLMs on AMD hardware · Low-cost deployment · Private local AI
@@ -22,7 +22,7 @@ hero.meta: Run mainstream LLMs on AMD hardware · Low-cost deployment · Private
 ### 核心卖点
 features.eyebrow: Why choose zhuAI
 features.title: 为什么选择 zhuAI
-features.lead: 低成本使用 · 面向 AMD Halo AI PC · 本地部署，隐私可控
+features.lead: 性能领先 · 低成本使用 · 本地部署，隐私可控
 features.card1Title: 低成本使用
 features.card1Body: 在消费级硬件上运行主流模型，降低部署与使用成本。
 features.card2Title: 面向 AMD Halo AI PC 优化
@@ -40,7 +40,7 @@ capabilities.item2Body: 将推理流程放在本地执行，适合更注重成�
 capabilities.item3Title: 构建自己的 token factory
 capabilities.item3Body: 为内容生成、知识处理和智能工作流提供可控的底层能力。
 capabilities.item4Title: 适合个人与中小团队
-capabilities.item4Body: 无需复杂云端基础设施，也能快速开始。
+capabilities.item4Body: 无需昂贵的云端基础设施，也能快速开始。
 
 ### 适用场景
 useCases.eyebrow: Use cases
@@ -80,8 +80,8 @@ header.cta: Download Trial
 
 ### Hero section
 hero.eyebrow: Local AI · optimized for AMD hardware
-hero.title: Run mainstream LLMs on AMD hardware
-hero.copy: zhuAI is a locally optimized AI tool for AMD hardware, helping individuals and small businesses deploy their own AI workflows at low cost.
+hero.title: Run mainstream LLMs on consumer-grade hardware
+hero.copy: zhuAI is a high-performance AI solution for deploying a private Token Factory and building your own AI workflows for small businesses and individual users.
 hero.primaryCta: Download Trial
 hero.secondaryCta: Learn More
 hero.meta: Run mainstream LLMs on AMD hardware · Low-cost deployment · Private local AI
@@ -89,13 +89,13 @@ hero.meta: Run mainstream LLMs on AMD hardware · Low-cost deployment · Private
 ### Core value props
 features.eyebrow: Why choose zhuAI
 features.title: Why choose zhuAI
-features.lead: Low-cost deployment · Optimized for AMD Halo AI PC · Local and privacy-conscious
+features.lead: High performance · Low-cost deployment · Local and privacy-conscious
 features.card1Title: Low-cost deployment
-features.card1Body: Run mainstream models on consumer-grade hardware and reduce deployment and usage costs.
+features.card1Body: Run mainstream models on consumer-grade hardware and reduce both deployment and usage costs.
 features.card2Title: Optimized for AMD Halo AI PC
-features.card2Body: Built with AMD hardware compatibility in mind to improve performance and usability.
+features.card2Body: Built with AMD hardware compatibility in mind to improve performance and overall usability.
 features.card3Title: Local deployment, privacy protected
-features.card3Body: Keep data local, reduce cloud dependency, and improve control and security.
+features.card3Body: Keep data local, reduce reliance on the cloud, and improve control and security.
 
 ### Capabilities
 capabilities.eyebrow: Built for local AI workflows
@@ -103,17 +103,17 @@ capabilities.title: Built for local AI workflows
 capabilities.item1Title: Support for mainstream LLMs
 capabilities.item1Body: Compatible with models such as GLM 5.2 for local inference and experimentation.
 capabilities.item2Title: Local inference
-capabilities.item2Body: Run inference locally for cost-sensitive and privacy-sensitive scenarios.
+capabilities.item2Body: Run inference locally for cost-sensitive, privacy-focused scenarios.
 capabilities.item3Title: Build your own token factory
-capabilities.item3Body: Provide a controllable foundation for content generation and intelligent workflows.
+capabilities.item3Body: Provide a controllable foundation for content generation and intelligent workflow automation.
 capabilities.item4Title: Designed for individuals and small teams
-capabilities.item4Body: Get started quickly without complex cloud infrastructure.
+capabilities.item4Body: Get started quickly without investing in expensive cloud infrastructure.
 
 ### Use cases
 useCases.eyebrow: Use cases
 useCases.title: Use cases
 useCases.card1Title: Internal knowledge assistant
-useCases.card1Body: Provide controllable AI support for enterprise workflows.
+useCases.card1Body: Deliver controllable AI support for internal enterprise workflows.
 useCases.card2Title: Personal and team AI workflows
 useCases.card2Body: Help individuals and small teams build their own local AI toolchain.
 useCases.card3Title: Content generation and intelligent applications
@@ -122,7 +122,7 @@ useCases.card3Body: Suitable for local content generation, Q&A, and lightweight 
 ### Hardware section
 hardware.eyebrow: Optimized for AMD hardware
 hardware.title: Optimized for AMD hardware
-hardware.body: zhuAI is specifically optimized for AMD hardware environments, helping users run mainstream models more efficiently on consumer-grade devices. It is well suited for scenarios such as AMD Halo AI PC, balancing performance, cost, and usability.
+hardware.body: zhuAI is specifically optimized for AMD hardware environments, helping users run mainstream models more efficiently on consumer-grade devices. It is well suited to scenarios such as AMD Halo AI PCs, balancing performance, cost, and usability.
 
 ### CTA section
 cta.title: Ready to experience local AI?
